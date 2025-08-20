@@ -1,0 +1,58 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KUN.UZ Clone</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <a href="/">
+                <img src="{% static 'img/rR89NU11gJ86GdWGXkyIqdYAooaEZu95_medium.jpg' %}" alt="KUN.UZ logo">
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/">Bosh sahifa</a></li>
+                <li><a href="/category/politics/">Siyosat</a></li>
+                <li><a href="/category/economy/">Iqtisodiyot</a></li>
+                <li><a href="/category/society/">Jamiyat</a></li>
+                <li><a href="/category/sport/">Sport</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Content -->
+    <main>
+        <section class="news">
+            <article>
+                <img src="{% static 'img/aFSerRbmjf5mLPtb8EHaXrx84N4T8apT_medium.jpg' %}" alt="Yangilik rasmi">
+                <h2>Yangilik sarlavhasi</h2>
+                <p>Bu yerda yangilik qisqacha tavsifi bo‘ladi...</p>
+                <a href="/post/1/">Batafsil o‘qish</a>
+            </article>
+
+            <article>
+                <img src="{% static 'img/sGxzFxYWSYsOtue9RmnigPfNa00sx-uo_medium.jpg' %}" alt="Yangilik rasmi">
+                <h2>Ikkinchi yangilik</h2>
+                <p>Bu yerda ikkinchi yangilik haqida qisqacha...</p>
+                <a href="/post/2/">Batafsil o‘qish</a>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 KUN.UZ Clone. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>
